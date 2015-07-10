@@ -17,7 +17,7 @@ Welcome to the tictactoe-Android wiki!
 * Go back to Java folder, create unbeatable AI
 * Derive medium AI from unbeatable 
 * Port the AI logic to Android project 
-* Add graphical features
+* Add more graphical features
 * Debug and iterate
 * **Release Candidate**
 * Polish the UI 
