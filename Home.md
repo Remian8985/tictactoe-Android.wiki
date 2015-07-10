@@ -2,7 +2,7 @@ Welcome to the tictactoe-Android wiki!
 
 
 
-# Software lifecycle and milestones: 
+### # Software lifecycle and milestones: 
 * Initial logic for backend -- single player (random placement AI) and 2-player 
 * Set up Android projects -- parallel work on welcome interface and the main game window
 * Make the main game window responsive (place noughts and crosses)
